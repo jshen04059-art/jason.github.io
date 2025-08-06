@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jason Oi | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    .skills li:hover {
+  background: #69b6ff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0f1c2e;
+      color: #f0f4f8;
+      line-height: 1.6;
+    }
+
+    a { color: #69b6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 60px;
+      background-color: #0f1c2e;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #99c7ff;
+    }
+
+    nav a {
+      margin-left: 28px;
+      color: #dbe9f6;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #69b6ff;
+    }
+
+    section {
+      padding: 80px 60px;
+    }
+
+    h1, h2 {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #ffffff;
+    }
+
+    .hero h1 span {
+      color: #69b6ff;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #a9c1d9;
+      margin: 20px 0 40px;
+      max-width: 600px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-right: 15px;
+      border: none;
+    }
+
+    .btn.primary {
+      background: #69b6ff;
+      color: #000;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 2px solid #69b6ff;
+      color: #69b6ff;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #ffffff;
+    }
+
+    .about p, .contact p {
+      max-width: 700px;
+      color: #c0d6e4;
+    }
+
+    .skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 0;
+    }
+
+    .skills li {
+      background: #1d2c45;
+      padding: 10px 16px;
+      border-radius: 8px;
+      color: #a0cfff;
+      font-weight: 500;
+    }
+
+    .projects .project {
+      margin-bottom: 40px;
+    }
+
+    .project h3 {
+      color: #69b6ff;
+      margin-bottom: 8px;
+    }
+
+    .project p {
+      color: #bcd2e6;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+      background: #0a1426;
+      color: #6d859f;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Jason Oi</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hello, I'm <span>Jason Oi</span></h1>
+    <p>Full-Stack Developer passionate about building performant web apps, secure APIs, and intuitive user experiences.</p>
+    <button class="btn primary">View Projects</button>
+    <button class="btn secondary">Download CV</button>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>I'm a developer who enjoys solving real-world problems with code. I specialize in full-stack web development using technologies like JavaScript, React, Node.js, and MySQL. I love turning ideas into functional, user-focused digital solutions.</p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2 class="section-title">Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3 / SCSS</li>
+      <li>JavaScript / TypeScript</li>
+      <li>React.js</li>
+      <li>Node.js</li>
+      <li>MySQL / MongoDB</li>
+      <li>Git & GitHub</li>
+      <li>REST APIs</li>
+      <li>Firebase</li>
+
+    </ul>
+
+    
+  </section>
+
+
+  
+  <section class="projects" id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project">
+      <h3>TaskFlow</h3>
+      <p>A collaborative task management app built with React and Firebase. Features include real-time sync and user authentication.</p>
+      <a href="#">GitHub Repo</a> | <a href="#">Live Demo</a>
+    </div>
+
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>This personal portfolio was built with clean HTML and CSS, focused on responsiveness, accessibility, and clarity.</p>
+      <a href="#">Source Code</a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Feel free to reach out at <a href="mailto:jason@example.com">jshen04059@gmail.com</a>, or connect with me on <a href="#">LinkedIn</a> and <a href="#">GitHub</a>.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Jason Oi. All rights reserved.
+  </footer>
+
+</body>
+</html>
